@@ -65,6 +65,7 @@ Meet your pocket-sized digital fitness coach! Reptievo AI is integrated directly
 * Powered by **Google Gemini 3.5 Flash Lite** for lightning-fast and highly accurate responses.
 * Custom-trained via tailored context injection on the application's unique RPE philosophy, features, and mechanics.
 * Context-Aware Memory: Maintains conversational context by remembering your recent messages within the active chat session, allowing for natural, multi-turn interactions and follow-up questions.
+* Personalized Coaching: Uses your current profile—including your fitness goal, body measurements, and experience level—and workouts logged since Monday to provide tailored training and nutrition advice. Takes your recorded weights, sets, reps, and RPE scores into account, and recognizes when no workouts have been logged for the current week.
 * Provides instant help with app navigation, workout mechanics, hypertrophy science, and macro nutrition.
 * Strictly stays in character — it won't answer non-fitness related prompts! 🛡️
 * Rate-limited to 40 messages per user per day to ensure fair usage and service stability.
@@ -243,6 +244,7 @@ Android App (Kotlin / Jetpack Compose)
 ## ✅ Current Features
 
 * Reptievo AI (Intelligent fitness assistant powered by Gemini 3.5 Flash Lite)
+* Personalized AI coaching based on your profile and current week's workout logs, including RPE scores
 * Authentication & email verification (with custom branded confirmation page)
 * User onboarding
 * Nutrition calculator
