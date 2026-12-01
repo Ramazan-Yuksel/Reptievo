@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-Smart fitness companion built with Python, Kotlin, Supabase and AWS.
+Smart fitness companion built with Python, Kotlin, Supabase and Oracle Cloud (previously AWS EC2).
 </p>
 
 <p align="center">
@@ -216,7 +216,7 @@ A proactive JWT refresh interceptor checks token expiry before every request and
 
 **Infrastructure**
 
-* AWS EC2
+* Oracle Cloud Infrastructure (OCI) — previously hosted on AWS EC2
 * Nginx (reverse proxy)
 * Let's Encrypt SSL (HTTPS)
 * DuckDNS (dynamic DNS)
