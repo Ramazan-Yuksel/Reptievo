@@ -223,6 +223,11 @@ A proactive JWT refresh interceptor checks token expiry before every request and
 * Brevo (transactional email)
 * GitHub Actions (CI/CD — automated deployment on every push to main)
 
+
+## 🧪 Testing
+
+284 automated tests covering API contracts, data handling, and frontend UI flows. Testing identified 4 application bugs, all of which were subsequently fixed.
+
 ---
 
 ## 🏗 Architecture
